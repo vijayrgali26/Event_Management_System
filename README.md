@@ -1,1 +1,1 @@
-# Event_Management_System
+# Event-management-system
